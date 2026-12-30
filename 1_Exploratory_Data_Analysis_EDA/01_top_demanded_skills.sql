@@ -18,9 +18,11 @@ LIMIT 10;
 
 /*
 Here's the breakdown of the most demanded skills for data engineers:
-SQL and Python are the most sought-after skills, with 29,221 and 28,776 job postings respectively. 
-Cloud platforms like AWS and Azure also show significant demand, with 17,823 and 14,143 postings. 
-Other notable skills include Spark, Airflow, Snowflake, Databricks, Java, GCP, and more. 
+
+- SQL and Python are the most sought-after skills, with 29,221 and 28,776 job postings respectively. 
+- Cloud platforms like AWS and Azure also show significant demand, with 17,823 and 14,143 postings. 
+- Other notable skills include Spark, Airflow, Snowflake, Databricks, Java, GCP, and more. 
+
 This information is crucial for data engineers looking to enhance their skill set to align with market demand.
 
 Key Takeaways:
